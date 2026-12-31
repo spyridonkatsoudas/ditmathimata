@@ -1,0 +1,206 @@
+/* Σπύρος Κατσούδας — φοιτητικά μαθήματα DIT, Άρτα */
+:root{
+  --paper:#F7F4EE;
+  --paper-2:#FFFFFF;
+  --ink:#1F2430;
+  --ink-2:#6A6559;
+  --navy:#1C2340;
+  --rule:#DCD5C7;
+  --rule-2:#EAE4D8;
+  --maxw:1180px;
+  --read:66ch;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Source Sans 3","Helvetica Neue",Arial,sans-serif;
+  font-size:17px;line-height:1.72;font-weight:400;
+}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+.narrow{max-width:760px;margin-left:auto;margin-right:auto}
+.read{max-width:var(--read)}
+
+/* ---------- announcement ---------- */
+.announce{background:var(--navy);color:#EDE8DC;text-align:center;font-size:.72rem;
+  letter-spacing:.17em;text-transform:uppercase;padding:9px 16px}
+.announce a{color:#EDE8DC}
+
+/* ---------- masthead ---------- */
+.masthead{background:var(--paper-2);border-bottom:1px solid var(--rule-2);padding:26px 0 22px;text-align:center}
+.wordmark{
+  display:inline-block;text-decoration:none;color:var(--ink);
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-weight:500;font-size:clamp(1.3rem,3.4vw,2rem);
+  letter-spacing:.26em;text-transform:uppercase;line-height:1;
+  text-indent:.26em;
+}
+.masthead .sub{
+  font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--ink-2);margin-top:12px
+}
+.mainnav{background:var(--paper-2);border-bottom:1px solid var(--rule-2)}
+.mainnav ul{list-style:none;margin:0;padding:0;display:flex;justify-content:center;
+  flex-wrap:wrap;gap:34px}
+.mainnav a{display:block;padding:13px 0;color:var(--ink);text-decoration:none;
+  font-size:.82rem;letter-spacing:.09em}
+.mainnav a:hover,.mainnav a:focus-visible{color:var(--navy);text-decoration:underline;text-underline-offset:5px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--navy);overflow:hidden;
+  display:grid;align-items:end;justify-items:end;min-height:min(74vh,600px)}
+.hero .art{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to left,rgba(28,35,64,.94) 0%,rgba(28,35,64,.80) 30%,rgba(28,35,64,0) 64%)}
+.hero-text{
+  position:relative;z-index:2;text-align:right;color:#F7F4EE;
+  max-width:min(620px,78%);padding:0 6% 7% 0;
+}
+.hero-eyebrow{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;margin:0 0 14px;color:#C8BFA6}
+.hero h1{
+  font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;
+  font-size:clamp(1.65rem,4.3vw,3.1rem);line-height:1.13;margin:0;letter-spacing:.005em;
+}
+@media (max-width:860px){
+  .hero{min-height:0;justify-items:stretch}
+  .hero .art{position:static;height:auto}
+  .hero::after{display:none}
+  .hero-text{text-align:center;max-width:none;padding:28px 24px 36px}
+}
+
+/* ---------- sections ---------- */
+section{padding:72px 0}
+section + section{border-top:1px solid var(--rule)}
+.center{text-align:center}
+h2{
+  font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;
+  font-size:clamp(1.55rem,3.2vw,2.3rem);line-height:1.18;margin:0 0 20px;letter-spacing:.01em;
+}
+h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;
+  font-size:1.3rem;margin:34px 0 8px;letter-spacing:.01em}
+p{margin:0 0 17px}
+a{color:var(--navy)}
+.lede{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.32rem;line-height:1.6;color:var(--ink)}
+
+/* drop cap */
+.dropcap::first-letter{
+  float:left;font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;
+  font-size:4.1rem;line-height:.84;padding:6px 12px 0 0;color:var(--navy);
+}
+
+/* small-caps link, the Weston-style call to action */
+.scl{
+  display:inline-block;color:var(--ink);text-decoration:none;
+  font-size:.76rem;letter-spacing:.19em;text-transform:uppercase;
+  border-bottom:1px solid var(--ink);padding-bottom:4px;margin-top:10px;
+}
+.scl:hover,.scl:focus-visible{color:var(--navy);border-color:var(--navy)}
+.scl-l{color:#F7F4EE;border-color:#F7F4EE}
+.scl-l:hover,.scl-l:focus-visible{color:#fff;border-color:#fff}
+
+/* ---------- course grid ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:40px 30px;margin-top:44px}
+.card{text-align:center;text-decoration:none;color:var(--ink);display:block}
+.card .plate{display:block;background:var(--paper-2);border:1px solid var(--rule-2);padding:26px 18px;margin-bottom:16px}
+.card svg{display:block;width:100%;height:auto}
+.card .t{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.18rem;line-height:1.3;display:block}
+.card .m{font-size:.8rem;color:var(--ink-2);letter-spacing:.04em;display:block;margin-top:5px}
+.card:hover .plate,.card:focus-visible .plate{border-color:var(--navy)}
+
+/* ---------- figures row ---------- */
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:34px;margin-top:40px;text-align:center}
+.figs b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;
+  font-size:clamp(2.4rem,5.5vw,3.5rem);line-height:1;letter-spacing:.01em}
+.figs span{display:block;font-size:.88rem;color:var(--ink-2);margin-top:10px;letter-spacing:.02em}
+
+/* ---------- table ---------- */
+table{border-collapse:collapse;width:100%;max-width:640px;margin:34px auto 0}
+caption{caption-side:top;font-size:.88rem;color:var(--ink-2);padding-bottom:14px}
+th,td{text-align:left;padding:13px 16px 13px 0;border-bottom:1px solid var(--rule);font-size:.97rem}
+th{font-weight:600;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+td.num{text-align:right;padding-right:0;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* ---------- problem ---------- */
+.p-light{background:var(--paper-2);border:1px solid var(--rule-2);padding:30px 32px;margin:30px 0}
+.p-light .src{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-2);margin:0 0 12px}
+.p-light h3{margin:0 0 16px;font-size:1.22rem}
+.fx{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.22rem;margin:12px 0;overflow-x:auto;letter-spacing:.01em}
+.step{font-size:.95rem;color:var(--ink-2);margin:16px 0 4px}
+.ans{display:inline-block;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.3rem;
+  border-top:1px solid var(--navy);border-bottom:1px solid var(--navy);padding:8px 0;margin-top:18px;min-width:120px}
+
+/* ---------- three columns ---------- */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:42px;margin-top:42px}
+.cols h3{margin-top:0}
+.cols svg{display:block;height:56px;width:auto;margin-bottom:16px}
+
+/* ---------- faq ---------- */
+.faq{max-width:760px;margin:34px auto 0;border-top:1px solid var(--rule)}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{padding:17px 2px;cursor:pointer;list-style:none;
+  font-family:"Cormorant Garamond",Georgia,serif;font-size:1.18rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--ink-2);font-size:1rem}
+.faq details[open] summary::after{content:"–"}
+.faq .a{padding:0 2px 18px;color:var(--ink-2)}
+
+/* ---------- dark band ---------- */
+.band{background:var(--navy);color:#EDE8DC}
+.band h2{color:#F7F4EE}
+.band p{color:#C9C2AE}
+.band a{color:#F7F4EE}
+
+/* ---------- footer ---------- */
+footer{background:var(--paper-2);border-top:1px solid var(--rule);padding:40px 0;text-align:center}
+footer p{font-size:.86rem;color:var(--ink-2);margin:0 auto;max-width:70ch}
+footer a{color:var(--ink-2)}
+
+.back{display:inline-block;font-size:.72rem;letter-spacing:.19em;text-transform:uppercase;
+  color:#C8BFA6;text-decoration:none;border-bottom:1px solid #6A6E8C;padding-bottom:3px}
+.back:hover{color:#F7F4EE;border-color:#F7F4EE}
+
+@media (max-width:760px){
+  section{padding:52px 0}
+  .mainnav ul{gap:20px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+
+
+/* ---------- hero with photograph ---------- */
+.hero-photo{justify-items:center;align-items:center;min-height:min(84vh,680px)}
+.hero-photo .art{object-fit:cover}
+.hero-photo::after{background:rgba(20,26,50,.56)}
+.hero-photo .hero-text{text-align:center;max-width:min(780px,88%);padding:40px 0}
+.hero-name{
+  font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;
+  font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.04;margin:0 0 22px;
+  letter-spacing:.02em;color:#FFFFFF;
+}
+.hero-photo .hero-eyebrow{line-height:2;margin-bottom:22px;color:#E6DFC9}
+.hero-photo h1{font-size:clamp(1.15rem,2.3vw,1.6rem);font-weight:400;
+  line-height:1.4;max-width:30ch;margin:0 auto;color:#F2EEE2}
+
+/* ---------- two column ---------- */
+.two{display:grid;grid-template-columns:1.15fr .85fr;gap:56px}
+@media (max-width:820px){.two{grid-template-columns:1fr;gap:36px}}
+
+ul.plain{list-style:none;margin:0 0 16px;padding:0;border-top:1px solid var(--rule)}
+ul.plain li{border-bottom:1px solid var(--rule);padding:10px 0;font-size:.98rem}
+ul.plain li a{color:var(--ink);text-decoration:none;display:block}
+ul.plain li a:hover,ul.plain li a:focus-visible{color:var(--navy);text-decoration:underline;text-underline-offset:4px}
+.small{font-size:.88rem;color:var(--ink-2)}
+
+/* ---------- services ---------- */
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:40px;margin-top:44px}
+.svc img{width:100%;height:230px;object-fit:cover;display:block;margin-bottom:20px}
+.svc h3{margin-top:0}
+.port{width:100%;height:300px;object-fit:cover;display:block;margin-bottom:24px}
+
+.announce .wrap{padding:0 28px}
+
+/* ---------- grade screenshots ---------- */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px;
+  margin-top:20px;align-items:start}
+.gallery figure{margin:0;background:var(--paper-2);border:1px solid var(--rule-2);padding:10px}
+.gallery img{width:100%;height:auto;display:block}
