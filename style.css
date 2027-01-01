@@ -240,12 +240,10 @@ a[href^="tel:"]{white-space:nowrap}
 .tile:hover,.tile:focus-visible{border-color:var(--navy)}
 .tile:hover .go,.tile:focus-visible .go{background:#2A3358}
 
-/* ---------- θέματα ενός μαθήματος ---------- */
-.exams{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
-.exams li{background:var(--paper-2);border:1px solid var(--rule);padding:20px 22px;display:flex;flex-direction:column}
-.exams .t{font-size:1.12rem;font-weight:600;line-height:1.35}
-.exams .m{font-size:.9rem;color:var(--ink-2);margin-top:4px}
-.exams .tag{font-size:.84rem;color:var(--navy);font-weight:600;margin-top:10px}
+/* ---------- αριθμημένη λίστα εξεταστικών ---------- */
+.lista{list-style:none;counter-reset:n;margin:4px 0 26px;padding:0;text-align:left;width:100%;border-top:1px solid var(--rule)}
+.lista li{counter-increment:n;border-bottom:1px solid var(--rule);padding:8px 2px 8px 2.2em;text-indent:-2.1em;font-size:.98rem;line-height:1.5}
+.lista li::before{content:counter(n) ")";display:inline-block;width:2.1em;text-indent:0;color:var(--ink-2)}
 
 /* ---------- υποσέλιδο, γραμμή επικοινωνίας ---------- */
 footer .foot-links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 28px;max-width:none;margin-top:14px}
