@@ -242,8 +242,8 @@ a[href^="tel:"]{white-space:nowrap}
 
 /* ---------- αριθμημένη λίστα εξεταστικών ---------- */
 .lista{list-style:none;counter-reset:n;margin:4px 0 26px;padding:0;text-align:left;width:100%;border-top:1px solid var(--rule)}
-.lista li{counter-increment:n;border-bottom:1px solid var(--rule);padding:8px 2px 8px 2.2em;text-indent:-2.1em;font-size:.98rem;line-height:1.5}
-.lista li::before{content:counter(n) ")";display:inline-block;width:2.1em;text-indent:0;color:var(--ink-2)}
+.lista li{counter-increment:n;display:flex;gap:14px;border-bottom:1px solid var(--rule);padding:10px 2px;font-size:1rem;line-height:1.5}
+.lista li::before{content:counter(n) ")";flex:0 0 1.7em;text-align:right;color:var(--ink-2);font-variant-numeric:tabular-nums}
 
 /* ---------- υποσέλιδο, γραμμή επικοινωνίας ---------- */
 footer .foot-links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 28px;max-width:none;margin-top:14px}
