@@ -252,3 +252,15 @@ footer .foot-links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 28
 .hero-plain{min-height:0;justify-items:center}
 .hero-plain::after{display:none}
 @media (max-width:760px){.mainnav ul{gap:0 20px}.mainnav a{padding:9px 0}}
+
+/* ---------- μενού σε μία σειρά σε υπολογιστή και τάμπλετ ---------- */
+@media (min-width:761px){
+  .mainnav ul{flex-wrap:nowrap;gap:clamp(12px,1.9vw,34px)}
+  .mainnav a{white-space:nowrap}
+}
+@media (min-width:761px) and (max-width:1020px){
+  .mainnav .wrap{padding:0 14px}
+  .mainnav ul{gap:12px}
+  .mainnav a{font-size:.74rem;letter-spacing:0}
+  .mainnav a.nav-agora{padding:8px 10px;letter-spacing:0}
+}
