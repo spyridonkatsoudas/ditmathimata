@@ -15,7 +15,12 @@
 | `grammiki-algevra.html` | Γραμμική Άλγεβρα |
 | `simata-systimata.html` | Σήματα και Συστήματα |
 | `logiki-schediasi.html` | Λογική Σχεδίαση |
-| `themata.html` | Πώληση θεμάτων, όλα τα μαθήματα |
+| `themata.html` | Πώληση θεμάτων, επιλογή μαθήματος |
+| `themata-analysi.html` | Όλα τα θέματα και τα πακέτα: Μαθηματική Ανάλυση |
+| `themata-diakrita.html` | Όλα τα θέματα και τα πακέτα: Διακριτά Μαθηματικά |
+| `themata-pithanotites.html` | Όλα τα θέματα και τα πακέτα: Πιθανότητες και Στατιστική |
+| `themata-simata.html` | Όλα τα θέματα και τα πακέτα: Σήματα και Συστήματα |
+| `themata-domes.html` | Όλα τα θέματα και τα πακέτα: Δομές Δεδομένων |
 | `themata-oles.html`, `themata-teleftaies.html` | Πακέτα θεμάτων Μαθηματικής Ανάλυσης |
 | `themata-diakrita-oles.html`, `themata-diakrita-teleftaies.html` | Πακέτα θεμάτων Διακριτών Μαθηματικών |
 | `themata-pithanotites-oles.html`, `themata-pithanotites-teleftaies.html` | Πακέτα θεμάτων Πιθανοτήτων και Στατιστικής |
